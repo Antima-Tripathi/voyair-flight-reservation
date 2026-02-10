@@ -1,0 +1,103 @@
+.login-page {
+  min-height: 100vh;
+  position: relative;
+  overflow-y: auto;
+}
+
+/* background */
+.bg {
+  position: fixed;
+  inset: 0;
+  background: url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=2074&q=80") center/cover;
+  z-index: -2;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  z-index: -1;
+}
+
+/* layout */
+.login-layout {
+  min-height: 100vh;
+  display: flex;
+  padding: 60px;
+  color: white;
+}
+
+/* left */
+.login-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 380px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  background: transparent;
+  border: 1px solid #fff;
+  color: white;
+  border-radius: 6px;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #00f2ff;
+  border: none;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.switch span {
+  color: #00f2ff;
+  cursor: pointer;
+}
+
+/* right */
+.login-right {
+  flex: 1;
+  padding-left: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* mobile */
+@media (max-width: 900px) {
+  .login-layout {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .login-right {
+    padding-left: 0;
+    margin-top: 40px;
+    text-align: center;
+  }
+}
+
+
+.error {
+  color: #ff4d4d;
+  font-size: 12px;
+  margin-top: -6px;
+  margin-bottom: 6px;
+}
